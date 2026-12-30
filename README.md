@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://makerhook.com"><img src="images/banner.png" alt="Industry Reports API by Makerhook" width="100%"></a>
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=industry-reports-api"><img src="images/banner.png" alt="Industry Reports API by Makerhook" width="100%"></a>
 </p>
 
 # Industry Reports API
 
-[![No API key](https://img.shields.io/badge/Makerhook-No%20API%20key%20needed-111827)](https://makerhook.com) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![No API key](https://img.shields.io/badge/Makerhook-No%20API%20key%20needed-111827)](https://makerhook.com?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Makerhook Industry Reports API** gives the sectors and sub-sectors of the catalogue, the report types, and the reports of each sector, newest first.
 
@@ -37,7 +37,7 @@ Use it to follow the publications of a sector, to build a filterable list of stu
 
 1. **No account needed**: every route of this repository is public.
 2. **Call `https://api.makerhook.com`** directly, without any key.
-3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp).
+3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api).
 
 ```bash
 pip install requests        # Python
@@ -48,7 +48,7 @@ pip install requests        # Python
 
 All sectors, parents first. The slug is the value of the sector filter.
 
-`GET https://api.makerhook.com/v1/sectors` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/sectors` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api)
 
 ### Request parameters
 
@@ -141,7 +141,7 @@ Real API response of 28 December 2026, abridged.
 
 All report types. The code is the value of the type filter.
 
-`GET https://api.makerhook.com/v1/report-types` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/report-types` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api)
 
 ### Request parameters
 
@@ -235,7 +235,7 @@ Real API response of 28 December 2026, abridged.
 
 Search published and forthcoming reports. All filters are optional and combined; several values of one filter mean any of them.
 
-`GET https://api.makerhook.com/v1/reports` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/reports` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api)
 
 ### Request parameters
 
@@ -454,7 +454,7 @@ No. The public catalogue (reports, sectors, report types and companies) is open 
 
 ### How much does it cost?
 
-Reading the public catalogue is free. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers).
+Reading the public catalogue is free. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api).
 
 ### How are sectors organised?
 
@@ -483,19 +483,19 @@ Any language that can make an HTTP request. This README shows Python and TypeScr
 
 ## Support
 
-- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api).
 - ✉️ Write to [contact@makerhook.com](mailto:contact@makerhook.com).
-- 🔑 [Get an API key](https://makerhook.com/en/account) for the routes under your account.
+- 🔑 [Get an API key](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api) for the routes under your account.
 
 ---
 
 <p align="center">
-  <a href="https://makerhook.com">
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=industry-reports-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Makerhook" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://makerhook.com">Makerhook</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=industry-reports-api">Makerhook</a>. Examples are released under the MIT license.</sub>
 </p>

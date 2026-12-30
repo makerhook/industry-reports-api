@@ -26,4 +26,4 @@ No API key needed.
 | Node.js | [`nodejs/list_report_types.mjs`](nodejs/list_report_types.mjs) |
 | Node.js | [`nodejs/sector_reports.mjs`](nodejs/sector_reports.mjs) |
 
-Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=industry-reports-api).
